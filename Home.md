@@ -1,3 +1,5 @@
 # CO453 Applications Programming - Windows Forms
 ## Georgia Gkegka
-### 
+* Welcome Form 1.1- 1.3
+* Data Entry Form 1.4
+* Calculator and Splash Splash Screen 1.5-1.11
