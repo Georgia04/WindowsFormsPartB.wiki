@@ -4,4 +4,4 @@
 * Data Entry Form 1.4
 * Calculator and Splash Splash Screen 1.5-1.11
 * RPS Game and Splash Screen 2.1-2.8
-*Currency Converter 3.1-3.14
+* Currency Converter 3.1-3.14
