@@ -10,3 +10,4 @@
 * Monkey Bash 3.5-3.6 & 3.12
 * My Pad 3.7-3.10 and 3.13
 * Target 3.11
+* Picture App 3.14
