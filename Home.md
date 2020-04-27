@@ -11,3 +11,4 @@
 * My Pad 3.7-3.10 and 3.13
 * Target 3.11
 * Picture App 3.14
+* Tipster Form and Tipster Results 4.1 - 4.6
