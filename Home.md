@@ -12,3 +12,6 @@
 * Target 3.11
 * Picture App 3.14
 * Tipster Form and Tipster Results 4.1 - 4.6
+* The Data Entry Form 2 (IS) 4.7
+* The Bill Form (IS) 4.8
+* The Totals Form (IS) 4.9 
