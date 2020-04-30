@@ -15,3 +15,4 @@
 * The Data Entry Form 2 (IS) 4.7
 * The Bill Form (IS) 4.8
 * The Totals Form (IS) 4.9 
+* The Calculator Form (IS) 1.10 
